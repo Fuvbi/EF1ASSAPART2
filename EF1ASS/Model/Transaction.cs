@@ -1,0 +1,26 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace EF1ASS.DatebaseContext.Model
+{
+    internal class Transaction
+    {
+        [Key]
+        public int Id { get; set; }
+
+        [MaxLength(255)]
+        public string Description { get; set; }
+
+        [Column("Amount")]
+        public decimal Amount { get; set; }
+
+        public DateTime Date { get; set; }
+
+        public int AL_Id { get; set; }
+    }
+}
